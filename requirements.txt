@@ -1,0 +1,4 @@
+depthai>=2.24.0
+mediapipe>=1.0.0
+opencv-python>=4.9.0
+numpy>=1.24.3
